@@ -44,7 +44,7 @@ utils/ → Helper and utility classes
 
 ### Clone the Repository
 
-git clone https://github.com/malikarshid01430-byte/Skill-Exchange-app.git
+git clone the project 
 
 ---
 
@@ -130,7 +130,7 @@ This project is for educational and development purposes
 
 ## 👨‍💻 Author
 
-Developed by Arshid Ahmad Malik
+Developed by Jishnu Kumar 
 
 ---
 
